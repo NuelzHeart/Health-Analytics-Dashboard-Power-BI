@@ -16,7 +16,6 @@
 - [Tools and Technologies](#tools-and-technologies)
 - [Data Preparation and Modelling](#data-preparation-and-modelling)
 - [Dashboard Structure](#dashboard-structure)
-- [Dashboard Previews](#dashboard-previews)
 - [Analytical Focus Areas](#analytical-focus-areas)
 - [Project Deliverables](#project-deliverables)
 - [How to Explore the Project](#how-to-explore-the-project)
@@ -116,47 +115,31 @@ The report consists of five interactive pages.
 
 Provides a high-level overview of the healthcare dataset through key indicators and summary visualisations.
 
+![Executive Summary Dashboard](Images/Executive%20Summary%20Dashboard.png)
+
 ### 2. Organ Analysis
 
 Explores organ classifications and compares healthy and damaged organ conditions.
+
+![Organ Analysis Dashboard](Images/Organ%20Analysis%20Dashboard.png)
 
 ### 3. Lifestyle Risk Analysis
 
 Examines lifestyle-related indicators, including smoking habits, alcohol consumption, BMI, and other health risk factors.
 
+![Lifestyle Risk Analysis Dashboard](Images/Lifestyle%20Risk%20Analysis%20Dashboard.png)
+
 ### 4. Patient Risk Profiler
 
 Provides a patient-level view for exploring individual patient characteristics and associated risk indicators.
+
+![Patient Risk Profiler Dashboard](Images/Patient%20Risk%20Profiler%20Dashboard.png)
 
 ### 5. Predictive Insights
 
 Presents additional analytical insights through risk indicators and patterns identified within the dataset.
 
-## Dashboard Previews
-
-The following screenshots provide a visual preview of the five dashboard pages.
-
-**Note:** Replace the image filenames below with the exact filenames in your `Images` folder if they differ.
-
-### Executive Summary
-
-![Executive Summary](Images/Executive-Summary.png)
-
-### Organ Analysis
-
-![Organ Analysis](Images/Organ-Analysis.png)
-
-### Lifestyle Risk Analysis
-
-![Lifestyle Risk Analysis](Images/Lifestyle-Risk-Analysis.png)
-
-### Patient Risk Profiler
-
-![Patient Risk Profiler](Images/Patient-Risk-Profiler.png)
-
-### Predictive Insights
-
-![Predictive Insights](Images/Predictive-Insights.png)
+![Predictive Insight Dashboard](Images/Predictive%20Insight%20Dashboard.png)
 
 ## Analytical Focus Areas
 
